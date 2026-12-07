@@ -1,0 +1,5 @@
+{
+  "name": "prompt-bar-mods",
+  "owner": { "name": "Tim Knittel" },
+  "plugins": [{ "name": "prompt-bar", "source": "./" }]
+}

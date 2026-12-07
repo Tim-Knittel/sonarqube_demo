@@ -1,0 +1,7 @@
+{
+  "name": "prompt-bar",
+  "version": "0.1.0",
+  "description": "Bar above the prompt: rings for context, 5h and 7d limits, prompt cache warm/cold, and a Master prompt button",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
